@@ -8,11 +8,11 @@
   },
   "dependencies": {
     "cheerio": "1.2.0",
-    "playwright": "1.65.2"
+    "playwright": "1.66.0"
   },
   "devDependencies": {
     "@types/node": "26.6.12",
-    "@playwright/test": "1.65.2",
+    "@playwright/test": "1.66.0",
     "ts-node": "10.9.2",
     "typescript": "7.0.2"
   },
